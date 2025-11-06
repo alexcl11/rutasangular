@@ -1,0 +1,9 @@
+<div>
+    <ul class="nav nav-pills flex-row flex-wrap">
+        @for (num of numeros; track num){
+            <li class="nav-item">
+                <a  class="nav-link" [routerLink]="['/tablamultiplicar', num]" routerLinkActive="active">Tabla del {{num}}</a>
+            </li>
+        }
+    </ul>
+</div>

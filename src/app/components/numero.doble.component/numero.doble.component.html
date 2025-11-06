@@ -1,3 +1,11 @@
 <div>
     <h1>Número Doble</h1>
+    @if (numero) {
+        <h2 style="color: blue;">El doble de {{ numero }} es {{ numeroDoble }}</h2>
+    } @else{
+        <h2 style="color: red;">No hemos recibido parámetro</h2>
+        <input type="number" name="cajanumero" #cajanumero>
+        <button class="btn btn-success" (click)="enviarParametros()">Enviar parámetro</button>
+    }
+    <button class="btn btn-primary" (click)="goToHome()">Volver al Home</button>
 </div>

@@ -1,0 +1,73 @@
+/* Estilos para la tabla de multiplicar (componente Tablamultiplicarrouting) */
+
+:host {
+	display: block;
+	padding: 12px;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #222;
+}
+
+h1 {
+	margin: 0 0 12px 0;
+	font-size: 1.4rem;
+	color: #0b5ed7; /* azul moderado */
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+	background: #fff;
+}
+
+thead th {
+	text-align: left;
+	padding: 10px 12px;
+	background: #0b5ed7;
+	color: #fff;
+	font-weight: 600;
+	font-size: 0.95rem;
+	border-bottom: 2px solid rgba(0,0,0,0.06);
+}
+
+tbody td {
+	padding: 8px 12px;
+	border-bottom: 1px solid rgba(0,0,0,0.06);
+	vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+	background: #f8f9fb; /* ligera franja */
+}
+
+tbody tr:hover {
+	background: rgba(11,94,215,0.04);
+}
+
+.no-data {
+	padding: 16px;
+	text-align: center;
+	color: #666;
+}
+
+/* Responsive: permitir scroll horizontal en pantallas muy pequeñas */
+.table-wrapper {
+	width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	border-radius: 4px;
+}
+
+@media (max-width: 480px) {
+	thead th {
+		font-size: 0.85rem;
+		padding: 8px;
+	}
+
+	tbody td {
+		padding: 8px;
+		font-size: 0.95rem;
+	}
+}
+

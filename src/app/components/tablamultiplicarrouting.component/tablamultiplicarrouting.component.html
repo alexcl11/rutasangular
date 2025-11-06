@@ -1,0 +1,23 @@
+<div>
+    <h1>Tabla Multiplicar</h1>
+    <app-menutablamultiplicar></app-menutablamultiplicar>
+    <hr>
+    @if(numero){
+        <table>
+            <thead>
+                <tr>
+                    <th>Operación</th>
+                    <th>Resultado</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for(operacion of operaciones; track operacion; let i = $index){
+                    <tr>
+                        <td>{{numero}} · {{i+1}}</td>
+                        <td>{{operacion}}</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>
